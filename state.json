@@ -1468,6 +1468,7 @@
    "RS-HU",
    "RS-ME",
    "RS-MK",
+   "RS-RO",
    "TR-GR",
    "XK-ME",
    "XK-MK"
@@ -1511,6 +1512,7 @@
    "cbc:RS-HU": 195.26,
    "cbc:RS-ME": 18.12,
    "cbc:RS-MK": 2.62,
+   "cbc:RS-RO": 18.49,
    "cbc:TR-GR": 3492.62,
    "cbc:XK-ME": 16.07,
    "cbc:XK-MK": 1.48
