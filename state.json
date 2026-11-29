@@ -1432,14 +1432,22 @@
  },
  "2026-11-30": {
   "cbc": [
+   "BA-RS",
    "ME-RS",
-   "RS-ME"
+   "MK-RS",
+   "RS-BA",
+   "RS-ME",
+   "RS-MK"
   ],
   "da": [],
   "final": false,
   "fp": {
+   "cbc:BA-RS": 13.97,
    "cbc:ME-RS": 198.93,
-   "cbc:RS-ME": 18.12
+   "cbc:MK-RS": 63.79,
+   "cbc:RS-BA": 1.61,
+   "cbc:RS-ME": 18.12,
+   "cbc:RS-MK": 2.62
   },
   "ids": [
    [
