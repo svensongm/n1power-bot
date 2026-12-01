@@ -1365,16 +1365,28 @@
  },
  "2026-12-02": {
   "cbc": [
+   "AT-CH",
+   "BA-RS",
+   "CH-AT",
+   "CH-DE",
+   "DE-CH",
    "ME-RS",
    "MK-RS",
+   "RS-BA",
    "RS-ME",
    "RS-MK"
   ],
   "da": [],
   "final": false,
   "fp": {
+   "cbc:AT-CH": 0.89,
+   "cbc:BA-RS": 20.53,
+   "cbc:CH-AT": 418.87,
+   "cbc:CH-DE": 7.51,
+   "cbc:DE-CH": 480.87,
    "cbc:ME-RS": 271.92,
    "cbc:MK-RS": 25.09,
+   "cbc:RS-BA": 0.17,
    "cbc:RS-ME": 5.93,
    "cbc:RS-MK": 6.76
   },
