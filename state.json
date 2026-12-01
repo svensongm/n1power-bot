@@ -1408,7 +1408,12 @@
    "XK-ME",
    "XK-MK"
   ],
-  "da": [],
+  "da": [
+   "CH",
+   "ME",
+   "MK",
+   "RS"
+  ],
   "final": false,
   "fp": {
    "cbc:AL-GR": 0.1,
@@ -1452,17 +1457,27 @@
    "cbc:RS-RO": 94.06,
    "cbc:TR-GR": 3223.92,
    "cbc:XK-ME": 0.43,
-   "cbc:XK-MK": 0.02
+   "cbc:XK-MK": 0.02,
+   "da:CH": 6123.51,
+   "da:ME": 6349.79,
+   "da:MK": 6729.67,
+   "da:RS": 7190.89
   },
   "ids": [
    [
-    734,
-    735
+    744,
+    745,
+    746,
+    747,
+    748
    ]
   ],
   "names": [
    "cbc_see",
-   "cbc_ch"
+   "cbc_ch",
+   "prices_table",
+   "prices_calendar_1",
+   "prices_calendar_2"
   ],
   "posted": "09:30"
  }
