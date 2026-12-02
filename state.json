@@ -1367,6 +1367,7 @@
   "cbc": [
    "AT-CH",
    "BA-RS",
+   "BG-MK",
    "BG-RS",
    "CH-AT",
    "CH-DE",
@@ -1374,6 +1375,7 @@
    "HR-RS",
    "HU-RS",
    "ME-RS",
+   "MK-BG",
    "MK-RS",
    "RS-BA",
    "RS-BG",
@@ -1387,6 +1389,7 @@
   "fp": {
    "cbc:AT-CH": 1.95,
    "cbc:BA-RS": 209.41,
+   "cbc:BG-MK": 61.13,
    "cbc:BG-RS": 321.42,
    "cbc:CH-AT": 2169.67,
    "cbc:CH-DE": 2318.74,
@@ -1394,6 +1397,7 @@
    "cbc:HR-RS": 33.97,
    "cbc:HU-RS": 2.1,
    "cbc:ME-RS": 1514.91,
+   "cbc:MK-BG": 7.79,
    "cbc:MK-RS": 243.76,
    "cbc:RS-BA": 0.07,
    "cbc:RS-BG": 1.11,
