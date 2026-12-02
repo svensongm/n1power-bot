@@ -1365,6 +1365,7 @@
  },
  "2026-12-03": {
   "cbc": [
+   "BA-RS",
    "ME-RS",
    "MK-RS",
    "RS-BA",
@@ -1374,6 +1375,7 @@
   "da": [],
   "final": false,
   "fp": {
+   "cbc:BA-RS": 209.41,
    "cbc:ME-RS": 1514.91,
    "cbc:MK-RS": 243.76,
    "cbc:RS-BA": 0.07,
