@@ -1376,6 +1376,7 @@
    "CH-AT",
    "CH-DE",
    "CH-FR",
+   "CH-IT",
    "DE-CH",
    "FR-CH",
    "GR-AL",
@@ -1384,6 +1385,7 @@
    "HR-BA",
    "HR-RS",
    "HU-RS",
+   "IT-CH",
    "IT-ME",
    "ME-AL",
    "ME-BA",
@@ -1406,7 +1408,12 @@
    "XK-ME",
    "XK-MK"
   ],
-  "da": [],
+  "da": [
+   "CH",
+   "ME",
+   "MK",
+   "RS"
+  ],
   "final": false,
   "fp": {
    "cbc:AL-GR": 0.0,
@@ -1420,6 +1427,7 @@
    "cbc:CH-AT": 2169.67,
    "cbc:CH-DE": 2318.74,
    "cbc:CH-FR": 205.23,
+   "cbc:CH-IT": 9.94,
    "cbc:DE-CH": 26.71,
    "cbc:FR-CH": 61.34,
    "cbc:GR-AL": 1005.68,
@@ -1428,6 +1436,7 @@
    "cbc:HR-BA": 0.0,
    "cbc:HR-RS": 33.97,
    "cbc:HU-RS": 2.1,
+   "cbc:IT-CH": 794.43,
    "cbc:IT-ME": 1047.5,
    "cbc:ME-AL": 9.59,
    "cbc:ME-BA": 452.19,
@@ -1448,17 +1457,27 @@
    "cbc:RS-RO": 245.98,
    "cbc:TR-GR": 3919.64,
    "cbc:XK-ME": 0.96,
-   "cbc:XK-MK": 92.06
+   "cbc:XK-MK": 92.06,
+   "da:CH": 8761.49,
+   "da:ME": 7034.05,
+   "da:MK": 9257.26,
+   "da:RS": 11309.04
   },
   "ids": [
    [
-    753,
-    754
+    764,
+    765,
+    766,
+    767,
+    768
    ]
   ],
   "names": [
    "cbc_see",
-   "cbc_ch"
+   "cbc_ch",
+   "prices_table",
+   "prices_calendar_1",
+   "prices_calendar_2"
   ],
   "posted": "09:30"
  }
