@@ -1,96 +1,4 @@
 {
- "2026-12-01": {
-  "cbc": [
-   "AL-GR",
-   "AL-ME",
-   "AT-CH",
-   "BA-HR",
-   "BA-ME",
-   "BA-RS",
-   "BG-MK",
-   "BG-RS",
-   "CH-AT",
-   "CH-DE",
-   "CH-FR",
-   "CH-IT",
-   "DE-CH",
-   "FR-CH",
-   "GR-AL",
-   "GR-MK",
-   "GR-TR",
-   "HR-BA",
-   "HR-RS",
-   "HU-RS",
-   "IT-CH",
-   "IT-ME",
-   "ME-AL",
-   "ME-BA",
-   "ME-IT",
-   "ME-RS",
-   "ME-XK",
-   "MK-BG",
-   "MK-GR",
-   "MK-RS",
-   "MK-XK",
-   "RO-RS",
-   "RS-BA",
-   "RS-BG",
-   "RS-HR",
-   "RS-HU",
-   "RS-ME",
-   "RS-MK",
-   "RS-RO",
-   "TR-GR",
-   "XK-ME",
-   "XK-MK"
-  ],
-  "da": [
-   "AL",
-   "AT",
-   "BE",
-   "BG",
-   "CH",
-   "CZ",
-   "DE",
-   "ES",
-   "FR",
-   "GR",
-   "HR",
-   "HU",
-   "IT",
-   "IT-CSUD",
-   "IT-NORD",
-   "IT-SUD",
-   "ME",
-   "MK",
-   "NL",
-   "PL",
-   "RO",
-   "RS",
-   "SI",
-   "SK"
-  ],
-  "excel": true,
-  "final": true,
-  "fp": {},
-  "ids": [
-   [
-    716,
-    717,
-    718,
-    719,
-    720
-   ]
-  ],
-  "names": [
-   "cbc_see",
-   "cbc_ch",
-   "prices_table",
-   "prices_calendar_1",
-   "prices_calendar_2"
-  ],
-  "posted": "10:12"
- },
  "2026-12-02": {
   "cbc": [
    "AL-GR",
@@ -986,6 +894,10 @@
   "final": true
  },
  "2026-12-10": {
+  "excel": true,
+  "final": true
+ },
+ "2026-12-11": {
   "excel": true,
   "final": true
  }
